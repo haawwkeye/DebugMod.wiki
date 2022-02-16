@@ -1,3 +1,5 @@
+**There are probably some other things that I'm forgetting here**
+
 # Wiki
 - [ ] Finish the wiki page _Probably won't be done for a while_
 - [ ] [Work on commands wiki page](https://github.com/haawwkeye/DebugMod/wiki/Commands)
