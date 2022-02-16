@@ -4,7 +4,7 @@
 **Probably some other stuff I'm forgetting**
 
 # Modder Support
-- [ ] Add more functions for developers like DebugModAPI Namespace?
+- [ ] Add more functions for developers like DebugModAPI _or DebugMod.API_ Namespace?
 - [ ] Make it so other plugins can access **SOME** functions like the INTERNALSETUP.RegisterCommand which has some error handling
 **Probably some other stuff I'm forgetting**
 
